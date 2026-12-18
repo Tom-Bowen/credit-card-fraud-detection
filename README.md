@@ -39,15 +39,7 @@ pip install -r requirements.txt
 Open fraud_detection.ipynb using Jupyter Notebook
 or Google Colab.
 
-## Results
-
-[Add model performance metrics and visualisations]
-
-## Dataset
-
-[Add original Kaggle dataset link and access instructions]
-
-## My Contribution
+## Contributions
 
 Contributed to data preprocessing, exploratory data
 analysis and the development of data visualisations.
